@@ -1,2 +1,7 @@
-# wordpress-fakturi-proizvodstvo-releases
-Official WordPress installation packages for the Production Sales plugin
+# Фактури и производство за WordPress
+
+[Изтегли последната стабилна версия](https://github.com/ipprokopiev/wordpress-fakturi-proizvodstvo-releases/releases/latest/download/fakturi-i-proizvodstvo.zip)
+
+В WordPress отворете **Разширения → Добавяне на ново разширение → Качване на разширение** и качете ZIP файла. Пакетът включва дистрибуторската ценова листа.
+
+За ръчна проверка след инсталацията отворете **Производство → Настройки → Обновяване**. Приложението проверява публичните издания на това хранилище без GitHub токен.
